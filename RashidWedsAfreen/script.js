@@ -44,7 +44,6 @@ function startMusic() {
   const audio = new Audio(CONFIG.music);
   const button = $('music');
   audio.loop = true;
-  audio.volume = 0.5;
   const sync = () => {
     button.textContent = audio.paused ? 'Play music' : 'Pause music';
     button.setAttribute('aria-pressed', String(!audio.paused));
@@ -55,6 +54,17 @@ function startMusic() {
   button.addEventListener('click', () => (audio.paused ? play() : audio.pause()));
   button.hidden = false;
   play();
+
+  // Go quiet when the guest leaves the page, and carry on when they come back.
+  let resume = false;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      resume = !audio.paused;
+      audio.pause();
+    } else if (resume) {
+      play();
+    }
+  });
 }
 
 /* Countdown */

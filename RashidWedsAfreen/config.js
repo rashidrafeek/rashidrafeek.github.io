@@ -13,8 +13,9 @@ const CONFIG = {
   // Couple photo in portrait shape, e.g. 'photo.jpg'
   photo: '',
 
-  // Background music, e.g. 'music.mp3'. Starts when the invitation is opened.
-  music: '',
+  // Background music. Starts when the invitation is opened and repeats. Set the loudness in the
+  // file itself: iPhones ignore volume set by a web page.
+  music: 'music.mp3',
 
   // Firebase Realtime Database address for the wishes wall (setup in README.md),
   // e.g. 'https://your-project-default-rtdb.asia-southeast1.firebasedatabase.app'
