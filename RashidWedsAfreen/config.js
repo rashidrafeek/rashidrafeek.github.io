@@ -1,7 +1,7 @@
 // Optional parts of the invitation. Anything left empty stays hidden.
 // Names, parents, date and venue wording are in index.html.
 const CONFIG = {
-  // What the countdown counts to. Noon is a stand-in until the lunch time is fixed.
+  // What the countdown counts to: lunch at 12 noon, Indian time.
   weddingTime: '2027-07-26T12:00:00+05:30',
 
   // The "Get directions" link. Replace with the venue's exact Google Maps share link.

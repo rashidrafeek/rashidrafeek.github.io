@@ -19,7 +19,7 @@ Add `?to=` to the link: `.../RashidWedsAfreen/?to=Shameer%20and%20family` shows
 | Countdown time, map link, phone numbers, photo, music, wishes wall | `config.js` |
 | Picture shown when the link is shared | `share.jpg` (1200 × 630, has the date and venue in it) |
 
-If the date changes, update `index.html` (including the `<meta>` tags at the top),
+If the date or time changes, update `index.html` (including the `<meta>` tags at the top),
 `weddingTime` in `config.js`, and `share.jpg`.
 
 ## Turning on the wishes wall
