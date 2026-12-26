@@ -55,5 +55,5 @@ Firebase console.
 
 ## Credits
 
-Fonts are Aref Ruqaa, Alegreya and Amiri Quran, under the licences in `fonts/`. The verse
+Fonts are Cormorant Garamond, EB Garamond and Amiri Quran, under the licences in `fonts/`. The verse
 translation is Saheeh International.
