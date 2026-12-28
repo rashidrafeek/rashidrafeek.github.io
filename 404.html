@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Rashid &amp; Afreen</title>
+<script>
+(function () {
+  var match = location.pathname.match(/^\/rashidwedsafreen(\/.*)?$/i);
+  if (match && !location.pathname.startsWith('/RashidWedsAfreen/')) {
+    location.replace('/RashidWedsAfreen' + (match[1] || '/') + location.search + location.hash);
+  }
+})();
+</script>
+<style>
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #0f2220;
+    color: #ded6c4;
+    font: 1.125rem/1.6 Georgia, serif;
+    text-align: center;
+  }
+  body {
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  main { max-width: 28rem; }
+  h1 {
+    margin: 0 0 .5rem;
+    font-weight: 500;
+    font-size: 2rem;
+    color: #b9a171;
+  }
+  p { margin: 0 0 1.5rem; }
+  a {
+    display: inline-block;
+    padding: .65em 1.5em .7em;
+    border-radius: 2em;
+    background: #b9a171;
+    color: #091716;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a:hover { background: #c9b489; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>Looking for Rashid &amp; Afreen’s wedding invitation?</p>
+  <a href="/RashidWedsAfreen/">Open invitation</a>
+</main>
+</body>
+</html>
